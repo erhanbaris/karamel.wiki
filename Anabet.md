@@ -1,3 +1,3 @@
-# Karamel 0.1 kılavuzu
+# Karamel Dili Kılavuzu
 
 Hoş geldiniz! Bu Karamel dili kılavuzları sayfası.
