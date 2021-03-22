@@ -1,3 +1,8 @@
 # Karamel Dili Kılavuzu
 
-Hoş geldiniz! Bu Karamel dili kılavuzları sayfası.
+Hoş geldiniz! Bu kılavuz Karamel dili içindir.
+
+## Kılavuzun Bölümleri
+
+Karamel'de neler yeni?
+Karamel'i öğrenmek
